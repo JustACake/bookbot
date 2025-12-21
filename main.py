@@ -1,13 +1,13 @@
+from stats import get_num_words, text_to_dict
+
 def get_book_text(file):
     with open(file) as f:
         file_contents = f.read()
     return file_contents
 
-def word_count(text):
-    words = text.split()
-    return f"Found {len(words)} total words"
-
 def main():
-    print(word_count(get_book_text("books/frankenstein.txt")))
+    #print(get_num_words(get_book_text("books/frankenstein.txt")))
+    print(text_to_dict(get_book_text("books/frankenstein.txt")))
+
 
 main()
